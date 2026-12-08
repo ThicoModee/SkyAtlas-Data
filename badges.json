@@ -1,4 +1,12 @@
 {
   "schemaVersion": 1,
-  "players": {}
+  "players": {
+    "11edd38d-a132-4f68-926d-3274946abf1a": {
+      "name": "Interitus_",
+      "role": "owner",
+      "badge": true,
+      "nameColor": "#55FFFF",
+      "levelColor": null
+    }
+  }
 }
